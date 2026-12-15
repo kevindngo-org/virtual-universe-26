@@ -48,6 +48,8 @@ Learn about:
 
 ## Section 3: GitHub Universe Highlights
 
+To preview the landing page locally, start the [content API](https://github.com/kevindngo-org/universe-content-api) and run `python3 -m http.server 8000 --directory docs` from this repository. Open [localhost:8000](http://localhost:8000). The keynote highlights default to `http://localhost:3001`; to use another API origin, set `data-api-base` on the `keynote-highlights` section in `docs/index.html`. For a hosted HTTPS page, use an HTTPS API origin that allows requests from the page's origin. The keynote recap link still works without the API.
+
 ### Putting it all together
 
 [![Open in Copilot App](https://img.shields.io/badge/Open_in_Copilot_App-238636?style=flat&logo=githubcopilot&logoColor=white)](https://github.com/copilot/app/launch?open=ghapp%3A%2F%2Fsession%2Fnew%3Frepo%3Doctodemo%252Fvirtual-universe-26%26canvas%3Duniverse-cheatsheet-artifact)
